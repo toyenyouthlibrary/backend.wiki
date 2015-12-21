@@ -13,6 +13,9 @@
         <a href="https://github.com/toyenyouthlibrary/specification/wiki/create_user.php">create_user.php</a>
       </li>
       <li>
+        <a href="https://github.com/toyenyouthlibrary/specification/wiki/delete_user.php">delete_user.php</a>
+      </li>
+      <li>
         <a href="https://github.com/toyenyouthlibrary/specification/wiki/get_user.php">get_user.php</a>
       </li>
     </ul>
