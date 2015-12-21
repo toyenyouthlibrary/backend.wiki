@@ -1,5 +1,3 @@
-# create_user.php
-
 Tries to add a user to the database. Returns a status message telling whether the request failed or succeeded.
 
 ## Parameters
