@@ -11,12 +11,10 @@ Tries to add a user to the database. Returns a status message telling whether th
 
 ## Response
 * `error` (integer) - The error status number
-* `message` (string) - Message describing the error
 
 Example:
 ```
 {
-  "error": "1",
-  "message": "User already exists"
+  "error": "0",
 }
 ```
