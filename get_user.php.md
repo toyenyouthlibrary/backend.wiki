@@ -5,7 +5,6 @@ Tries to retrieve a user from the backend. Returns a status message telling whet
 
 ## Response
 * `error` (integer) - The error status number
-* `message` (string) - Message describing the error
 * `user`(object) - The user object
 
 Example:
