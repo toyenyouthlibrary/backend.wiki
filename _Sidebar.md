@@ -8,4 +8,7 @@
       </li>
     </ul>
   </li>
+  <li>
+    <a href="https://github.com/toyenyouthlibrary/specification/wiki/Errors">Errors</a>
+  </li>
 </ul>
