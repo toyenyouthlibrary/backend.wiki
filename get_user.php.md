@@ -1,4 +1,4 @@
-Tries to retrieve a user from the backend. Returns a status message telling whether the request failed or succeeded, and the actual user if succeeded.
+Tries to retrieve a user from the database. Returns a status message telling whether the request failed or succeeded, and the actual user if succeeded.
 
 ## Parameters
 * `username` (string) - The unique identifier for a user
