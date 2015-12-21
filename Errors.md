@@ -1,4 +1,4 @@
-#### List of errors used by the API
+#### List of errors
 
 * 0 = Request succeeded
 * 1 = Could not connect to the database
