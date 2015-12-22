@@ -1,5 +1,10 @@
 #### List of errors
 
 * 0 = Request succeeded
-* 1 = User already exists
-* 2 = User does not exist
+
+##Create user
+* 2 = User already exists
+* 3 = Username is taken
+
+##Get user info
+* 4 = User does not exist
