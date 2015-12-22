@@ -1,6 +1,5 @@
 #### List of errors
 
 * 0 = Request succeeded
-* 1 = Could not connect to the database
-* 2 = User already exists
-* 3 = User does not exist
+* 1 = User already exists
+* 2 = User does not exist
