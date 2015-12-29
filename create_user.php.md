@@ -10,11 +10,11 @@ Tries to add a user to the database. Returns a status message telling whether th
 * `birth` (string) - The user's birth date
 
 ## Response
-* `error` (integer) - The error status number
+* `error` (string) - The error status number
 
 Example:
 ```
 {
-  "error": "0",
+  "error": "some string",
 }
 ```
