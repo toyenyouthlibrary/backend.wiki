@@ -42,6 +42,9 @@
           <li>
             <a href="https://github.com/toyenyouthlibrary/specification/wiki/deliver_book.php">deliver_book.php</a>
           </li>
+          <li>
+            <a href="https://github.com/toyenyouthlibrary/specification/wiki/get_lended_books.php">get_lended_books.php</a>
+          </li>
           
         </ul>
     </ul>
