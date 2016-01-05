@@ -7,10 +7,10 @@ none
 
 ## Response
 * `error` (string) - The error status text
-* `books` (array) - The date the user lended the book
-* `books`.`id` (timestamp) - The ID of the book
-* `books`.`RFID` (string) - The Radio Frequency identification ID of the book
-* `books`.`ISBN` (string) - The International Standard Book Number of the book
+* `books` (array) - List of books
+* `books`.$i.`id` (timestamp) - The ID of the book
+* `books`.$i.`RFID` (string) - The Radio Frequency identification ID of the book
+* `books`.$i.`ISBN` (string) - The International Standard Book Number of the book
 
 Examples:
 
