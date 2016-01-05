@@ -11,7 +11,7 @@ Get all information about a specific book
     * `total_lend_time` (array) - time measured in [months, days, hours, minutes, seconds] the book has been borrowed by someone
     * `total_lend_times` (int) - times the book has been borrowed by someone
     * `borrowers` (array)
-        * $i - index of a user that has borrowed the book
+        * $i (array) - index of a user that has borrowed the book
             * `id` (int) - ID of the user
             * `username` (string) - The name of the user
             * `RFID` (string) - The Radio Frequency identification ID of the user
@@ -67,7 +67,7 @@ Book not existing:
    "error":"Boken er ikke registrert."
 }
 ```
-Book neverlended:
+Book never borrowed:
 ```
 {  
    "error":"",
