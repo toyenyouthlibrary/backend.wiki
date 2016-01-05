@@ -45,6 +45,12 @@
           <li>
             <a href="https://github.com/toyenyouthlibrary/backend/wiki/get_lended_books.php">get_lended_books.php</a>
           </li>
+          <li>
+            <a href="https://github.com/toyenyouthlibrary/backend/wiki/get_books.php">get_books.php</a>
+          </li>
+          <li>
+            <a href="https://github.com/toyenyouthlibrary/backend/wiki/get_book_info.php">get_book_info.php</a>
+          </li>
           
         </ul>
     </ul>
