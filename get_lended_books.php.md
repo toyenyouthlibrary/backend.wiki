@@ -11,7 +11,9 @@ Lists lended books by the requested user
 * `RFID` (string) - The Radio Frequency IDentification of the book
 * `ISBN` (string) - The International Standard Book Number of the book
 
-Example:
+Examples:
+
+Success:
 ```
 {  
    "error":"",
@@ -29,5 +31,17 @@ Example:
          "ISBN":"705-18-025-4788-5"
       }
    ]
+}
+```
+No books:
+```
+{  
+   "error":"Brukeren har ikke lånt noen bøker."
+}
+```
+Other error:
+```
+{  
+   "error":"Error String"
 }
 ```
