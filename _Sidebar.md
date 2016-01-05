@@ -3,12 +3,12 @@
   
   
   <li>
-    <a href="https://github.com/toyenyouthlibrary/specification/wiki">Home</a>
+    <a href="https://github.com/toyenyouthlibrary/backend/wiki">Home</a>
   </li>
   
   
   <li>
-    <a href="https://github.com/toyenyouthlibrary/specification/wiki/Errors">Errors</a>
+    <a href="https://github.com/toyenyouthlibrary/backend/wiki/Errors">Errors</a>
   </li>
   
   
@@ -19,16 +19,16 @@
     User handling
         <ul>
           <li>
-            <a href="https://github.com/toyenyouthlibrary/specification/wiki/create_user.php">create_user.php</a>
+            <a href="https://github.com/toyenyouthlibrary/backend/wiki/create_user.php">create_user.php</a>
           </li>
           <li>
-            <a href="https://github.com/toyenyouthlibrary/specification/wiki/delete_user.php">delete_user.php</a>
+            <a href="https://github.com/toyenyouthlibrary/backend/wiki/delete_user.php">delete_user.php</a>
           </li>
           <li>
-            <a href="https://github.com/toyenyouthlibrary/specification/wiki/get_user.php">get_user.php</a>
+            <a href="https://github.com/toyenyouthlibrary/backend/wiki/get_user.php">get_user.php</a>
           </li>
           <li>
-            <a href="https://github.com/toyenyouthlibrary/specification/wiki/login_user.php">login_user.php</a>
+            <a href="https://github.com/toyenyouthlibrary/backend/wiki/login_user.php">login_user.php</a>
           </li>
         </ul>
     </ul>
@@ -37,13 +37,13 @@
     Book handling
         <ul>
           <li>
-            <a href="https://github.com/toyenyouthlibrary/specification/wiki/lend_book.php">lend_book.php</a>
+            <a href="https://github.com/toyenyouthlibrary/backend/wiki/lend_book.php">lend_book.php</a>
           </li>
           <li>
-            <a href="https://github.com/toyenyouthlibrary/specification/wiki/deliver_book.php">deliver_book.php</a>
+            <a href="https://github.com/toyenyouthlibrary/backend/wiki/deliver_book.php">deliver_book.php</a>
           </li>
           <li>
-            <a href="https://github.com/toyenyouthlibrary/specification/wiki/get_lended_books.php">get_lended_books.php</a>
+            <a href="https://github.com/toyenyouthlibrary/backend/wiki/get_lended_books.php">get_lended_books.php</a>
           </li>
           
         </ul>
