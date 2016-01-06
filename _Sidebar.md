@@ -25,7 +25,7 @@
             <a href="https://github.com/toyenyouthlibrary/backend/wiki/delete_user.php">delete_user.php</a>
           </li>
           <li>
-            <a href="https://github.com/toyenyouthlibrary/backend/wiki/get_user.php">get_user.php</a>
+            <a href="https://github.com/toyenyouthlibrary/backend/wiki/get_user_info.php">get_user_info.php</a>
           </li>
           <li>
             <a href="https://github.com/toyenyouthlibrary/backend/wiki/login_user.php">login_user.php</a>
