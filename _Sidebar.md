@@ -54,6 +54,15 @@
           
         </ul>
     </ul>
+    <ul>
+    Global
+        <ul>
+          <li>
+            <a href="https://github.com/toyenyouthlibrary/backend/wiki/get_global_stats.php">get_global_stats.php</a>
+          </li>
+          
+        </ul>
+    </ul>
     
   </li>
 </ul>
