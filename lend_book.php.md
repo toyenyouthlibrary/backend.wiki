@@ -8,9 +8,9 @@ Tries to lend a book. Returns a status message telling whether the request faile
 ## Response
 * `error` (string) - The error status text
 
-Example:
-```
+### Response Examples
+```json
 {
-  "error": "some string",
+  "error": "some string"
 }
 ```
