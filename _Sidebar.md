@@ -1,7 +1,4 @@
 #### Pages:
-<style>
-ul, li {list-style-type: none;}
-</style>
 <ul>
   <li>
     <a href="https://github.com/toyenyouthlibrary/backend/wiki">Home</a>
