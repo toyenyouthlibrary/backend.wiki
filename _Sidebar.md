@@ -22,6 +22,9 @@
             <a href="https://github.com/toyenyouthlibrary/backend/wiki/create_user.php">create_user.php</a>
           </li>
           <li>
+            <a href="https://github.com/toyenyouthlibrary/backend/wiki/add_contact_info.php">add_contact_info.php</a>
+          </li>
+          <li>
             <a href="https://github.com/toyenyouthlibrary/backend/wiki/delete_user.php">delete_user.php</a>
           </li>
           <li>
