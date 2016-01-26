@@ -4,7 +4,7 @@ Tries to add a user to the database. Returns a status message telling whether th
 * `username` (string) - The user's username (public)
 * `firstname` (string) - The user's first name
 * `lastname` (string) - The user's last name
-* `birth` (string) - The user's birth date
+* `birth` (datetime) - The user's birth date (YYYY-MM-DD HH:MM:SS)
 * `sex` (integer) - The user's sex (0 = not set, 1 = male, 2 = female)
 * `class` (string) - The user's class
 * `school` (string) - The user's school
