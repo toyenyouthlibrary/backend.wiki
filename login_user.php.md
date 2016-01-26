@@ -7,16 +7,16 @@ Verify whether a user exists or not
 ## Response
 * unnamed json array - contains 1 string; TRUE or FALSE
 
-Examples:
+### Response Examples
 
 Success:
-```
+```json
 [  
    "TRUE"
 ]
 ```
 Failure:
-```
+```json
 [  
    "FALSE"
 ]
