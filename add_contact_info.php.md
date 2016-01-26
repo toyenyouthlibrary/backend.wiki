@@ -8,8 +8,7 @@ Gets contact info and links it to a user.
 ## Response
 * `error` (string) - The error status text
 
-Example:
-
+### Example Responses
 Success:
 ```json
 {
