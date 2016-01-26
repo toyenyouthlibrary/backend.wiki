@@ -13,10 +13,10 @@ or
 * `total_times_borrowed` (int) - Total amount of times this user has borrowed a book
 * `total_time_borrowed` (array) - Calculated time the user has been borrowing books, live updated
 
-Examples:
+### Response Examples
 
 Success:
-```
+```json
 {  
    "rfid":"1",
    "userID":"1",
@@ -33,8 +33,8 @@ Success:
 }
 ```
 Error, user not found:
-```
+```json
 {
-   "error":"Klarte ikke å finne informasjon om brukeren."
+   "error":"Klarte ikke Ã¥ finne informasjon om brukeren."
 }
 ```
