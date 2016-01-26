@@ -14,7 +14,7 @@ Lists lended books by the requested user
 Examples:
 
 Success:
-```
+```json
 {  
    "error":"",
    "books":[  
@@ -34,13 +34,13 @@ Success:
 }
 ```
 No books:
-```
+```json
 {  
    "error":"Brukeren har ikke lånt noen bøker."
 }
 ```
 Other error:
-```
+```json
 {  
    "error":"Error String"
 }
