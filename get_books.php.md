@@ -12,10 +12,9 @@ none
 * `books`.$i.`RFID` (string) - The Radio Frequency identification ID of the book
 * `books`.$i.`ISBN` (string) - The International Standard Book Number of the book
 
-Examples:
-
+### Example Responses
 Success:
-```
+```json
 {
    "error": "",
    "books": [
@@ -33,7 +32,7 @@ Success:
 }
 ```
 No books:
-```
+```json
 {
    "error": "Ingen bøker er registrert."
 }
