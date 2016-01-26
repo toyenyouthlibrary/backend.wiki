@@ -11,8 +11,7 @@ Lists lended books by the requested user
 * `RFID` (string) - The Radio Frequency IDentification of the book
 * `ISBN` (string) - The International Standard Book Number of the book
 
-Examples:
-
+### Example Responses
 Success:
 ```json
 {  
