@@ -5,9 +5,9 @@ Tries to remove a user from the database. Returns a status message telling wheth
 ## Response
 * `error` (integer) - The error status number
 
-Example:
-```
+### Example Responses
+```json
 {
-  "error": "0",
+  "error": "0"
 }
 ```
