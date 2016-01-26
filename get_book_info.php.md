@@ -19,10 +19,9 @@ Get all information about a specific book
             * `borrowed_times` (int) - times the book has been borrowed by the current user
             * `current` (boolean) - TRUE if the user is currently borrowing the book
             * `current_time` (array / boolean) - FALSE if current = FALSE, if current = TRUE: array in the same format as the other "time" arrays
-Examples:
-
+### Example Responses
 Success:
-```
+```json
 {  
    "error":"",
    "book":{  
@@ -62,13 +61,13 @@ Success:
 }
 ```
 Book not existing:
-```
+```json
 {  
    "error":"Boken er ikke registrert."
 }
 ```
 Book never borrowed:
-```
+```json
 {  
    "error":"",
    "book":{  
