@@ -7,9 +7,9 @@ Deliver a book
 ## Response
 * `error` (string) - The error status text
 
-Example:
-```
+### Example Responses
+```json
 {
-  "error": "some string",
+  "error": "some string"
 }
 ```
