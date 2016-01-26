@@ -16,7 +16,7 @@ Tries to add a user to the database. Returns a status message telling whether th
 ## Response
 * `error` (string) - The error status text
 
-Example:
+### Example Responses
 
 Success:
 ```json
