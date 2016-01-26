@@ -8,10 +8,9 @@ none
 * `total_times_lended` (int) - Total amount of times a book has been lended
 * `total_time_lended` (array) - Calculated time all registered books have been lended
 
-Examples:
-
+### Example Responses
 Success:
-```
+```json
 {  
    "error":"",
    "total_time_lended":{  
@@ -25,7 +24,7 @@ Success:
 }
 ```
 Error, no books ever lended:
-```
+```json
 {  
    "error":"Ingen bøker er utlånt."
 }
