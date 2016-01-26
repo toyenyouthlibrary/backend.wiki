@@ -13,7 +13,7 @@ Tries to add a user to the database. Returns a status message telling whether th
 * `error` (string) - The error status text
 
 Example:
-```
+```json
 {
   "error": "some string",
 }
