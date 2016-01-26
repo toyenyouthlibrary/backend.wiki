@@ -1,6 +1,6 @@
 #### Pages:
 <style>
-ul {list-style-type: none;}
+ul, li {list-style-type: none;}
 </style>
 <ul>
   <li>
