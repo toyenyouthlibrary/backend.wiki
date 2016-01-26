@@ -15,6 +15,6 @@ Tries to add a user to the database. Returns a status message telling whether th
 Example:
 ```json
 {
-  "error": "some string",
+  "error": "some string"
 }
 ```
