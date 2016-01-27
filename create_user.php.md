@@ -11,7 +11,6 @@ Tries to add a user to the database. Returns a status message telling whether th
 * `password` (string) - Password of the user
 * `address` (string) - Address of the user
 * `rfid` (string) - The Radio Frequency Identificator for the user
-* `registered` (timestamp) - Date the user got registered
 
 ## Response
 * `error` (string) - The error status text
